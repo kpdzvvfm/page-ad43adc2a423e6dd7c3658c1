@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "2963e62eb46fcfbb2f5191ef",
+  "owner": "kpdzvvfm",
+  "repo": "page-ad43adc2a423e6dd7c3658c1",
+  "title": "91飞机场(91VPN)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ad43adc2a423e6dd7c3658c1",
+      "a": "91飞机场(91VPN)",
+      "b": "",
+      "entity": "91飞机场(91VPN)",
+      "brand": "91飞机场(91VPN)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "7f334ba8b5ae8643d083778c966fbea5714cfd3e1477fe49ca4125f9ca0f7350",
+      "content": {
+        "keyword1": "91飞机场(91VPN)",
+        "keyword2": "",
+        "primary_entity": "91飞机场(91VPN)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "91飞机场(91VPN) 专栏观察报告：梳理网络节点规划、周期接入方案与多平台通用客户端配置指引，提供务实冷静的数字化网络连接视角。",
+          "AI_DESCRIPTION": "91飞机场(91VPN) 专栏观察报告：梳理网络节点规划、周期接入方案与多平台通用客户端配置指引，提供务实冷静的数字化网络连接视角。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n* {box-sizing: border-box;margin: 0;padding: 0}\nbody {font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif;background-color: #f3f4f6;color: #1f2937;line-height: 1.7;padding-bottom: 70px;-webkit-font-smoothing: antialiased}\na {color: #7c3aed;text-decoration: none}\na:hover {text-decoration: underline}\n\n/* 顶部与色带层叠 Hero */\n.hero-band-primary {background-color: #18181b;color: #f4f4f5;padding: 56px 24px 44px;border-bottom: 4px solid #7c3aed}\n.hero-band-secondary {background-color: #6d28d9;color: #faf5ff;padding: 28px 24px}\n.hero-band-tertiary {background-color: #ede9fe;color: #3b0764;padding: 20px 24px;font-size: 0.95rem}\n.hero-inner {max-width: 860px;margin: 0 auto}\n.hero-eyebrow {font-size: 0.85rem;letter-spacing: 0.12em;text-transform: uppercase;color: #c4b5fd;margin-bottom: 12px}\nh1 {font-size: 2.3rem;line-height: 1.25;font-weight: 800;letter-spacing: -0.02em;margin-bottom: 16px}\n.hero-lead {font-size: 1.15rem;color: #d4d4d8;max-width: 720px}\n.hero-band-secondary .hero-inner {display: flex;flex-wrap: wrap;justify-content: space-between;align-items: center;gap: 16px;font-size: 1rem}\n.hero-stat-item {display: flex;flex-direction: column}\n.hero-stat-num {font-size: 1.4rem;font-weight: 700;color: #ffffff}\n.hero-stat-label {font-size: 0.8rem;color: #ddd6fe}\n\n/* 布局容器 */\n.content-wrapper {max-width: 860px;margin: 48px auto;padding: 0 20px}\n\n/* 通用区块 */\nsection {margin-bottom: 60px}\nh2 {font-size: 1.6rem;font-weight: 700;color: #111827;margin-bottom: 8px;letter-spacing: -0.01em}\n.section-subtext {font-size: 0.95rem;color: #6b7280;margin-bottom: 28px}\n\n/* 专栏散文体段落 */\n.essay-block {background: #ffffff;padding: 28px 32px;border-left: 5px solid #7c3aed;margin-bottom: 32px;box-shadow: 0 1px 3px rgba(0,0,0,0.05)}\n.essay-block p {margin-bottom: 16px;font-size: 1.02rem;color: #374151}\n.essay-block p:last-child {margin-bottom: 0}\n\n/* 单列大卡堆叠 - 套餐 */\n.plans-stack {display: flex;flex-direction: column;gap: 24px}\n.plan-card {background: #ffffff;border: 1px solid #e5e7eb;border-left: 6px solid #9ca3af;padding: 28px 32px;position: relative;box-shadow: 0 1px 2px rgba(0,0,0,0.04)}\n.plan-card.featured {border-left-color: #7c3aed;background: #faf5ff}\n.plan-badge {display: inline-block;background-color: #7c3aed;color: #ffffff;font-size: 0.75rem;font-weight: 600;padding: 3px 8px;border-radius: 2px;margin-bottom: 12px;text-transform: uppercase}\n.plan-header {display: flex;flex-wrap: wrap;justify-content: space-between;align-items: baseline;border-bottom: 1px solid #f3f4f6;padding-bottom: 16px;margin-bottom: 20px}\n.plan-name {font-size: 1.35rem;font-weight: 700;color: #111827}\n.plan-price-group {text-align: right}\n.plan-price {font-size: 1.6rem;font-weight: 800;color: #4c1d95}\n.plan-annual {font-size: 0.85rem;color: #6b7280}\n.plan-features {list-style: none;display: grid;grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));gap: 10px 24px}\n.plan-features li {font-size: 0.95rem;color: #4b5563;position: relative;padding-left: 18px}\n.plan-features li::before {content: \"—\";position: absolute;left: 0;color: #7c3aed}\n\n/* 客户端配置指导卡片 */\n.client-box {background: #ffffff;border-left: 5px solid #6b21a8;padding: 24px 28px;margin-bottom: 20px}\n.client-box h3 {font-size: 1.15rem;color: #1f2937;margin-bottom: 10px}\n.client-steps {margin-left: 20px;font-size: 0.95rem;color: #4b5563}\n.client-steps li {margin-bottom: 8px}\n\n/* 折叠 FAQ */\n.faq-container {display: flex;flex-direction: column;gap: 12px}\ndetails.faq-item {background: #ffffff;border: 1px solid #e5e7eb;border-left: 4px solid #7c3aed;padding: 16px 20px;cursor: pointer}\ndetails.faq-item summary {font-weight: 600;font-size: 1.05rem;color: #1f2937;outline: none;list-style: none;display: flex;justify-content: space-between;align-items: center}\ndetails.faq-item summary::-webkit-details-marker {display: none}\ndetails.faq-item summary::after {content: \"+\";font-size: 1.25rem;font-weight: 400;color: #7c3aed}\ndetails[open].faq-item summary::after {content: \"—\"}\ndetails.faq-item p {margin-top: 14px;font-size: 0.95rem;line-height: 1.6;color: #4b5563;border-top: 1px dashed #e5e7eb;padding-top: 12px}\n\n/* 底部固定式文字导航 */\n.fixed-bottom-nav {position: fixed;bottom: 0;left: 0;width: 100%;background: #18181b;border-top: 2px solid #7c3aed;padding: 14px 20px;z-index: 1000;box-shadow: 0 -2px 10px rgba(0,0,0,0.15)}\n.nav-inner {max-width: 860px;margin: 0 auto;display: flex;justify-content: space-between;align-items: center;font-size: 0.88rem}\n.nav-brand {color: #faf5ff;font-weight: 700;letter-spacing: 0.05em}\n.nav-links {display: flex;gap: 20px}\n.nav-links a {color: #d4d4d8;text-decoration: none;transition: color 0.15s ease}\n.nav-links a:hover {color: #c4b5fd;text-decoration: none}\n\n/* 适配移动端 */\n@media (max-width: 640px) {h1 {\n    font-size: 1.75rem;}\n  .plan-header {\n    flex-direction: column;align-items: flex-start;gap: 8px;}\n  .plan-price-group {\n    text-align: left;}\n  .plan-features {\n    grid-template-columns: 1fr;}\n  .nav-inner {\n    flex-direction: column;gap: 8px;text-align: center;}\n  .fixed-bottom-nav {\n    padding: 10px 16px;}\n  body {\n    padding-bottom: 90px;}}\n</style><header>\n  \n  <div class=\"hero-band-primary\">\n    <div class=\"hero-inner\">\n      <div class=\"hero-eyebrow\">技术手记与服务架构解析</div>\n      <h1>91飞机场(91VPN)</h1>\n      <p class=\"hero-lead\">重新审视远程数据交互的通路编排。在繁复的协议栈与动态链路之间，为日常检索、流媒体交付与团队协作建立秩序。</p>\n    </div>\n  </div>\n\n  \n  <div class=\"hero-band-secondary\">\n    <div class=\"hero-inner\">\n      <div class=\"hero-stat-item\">\n        <span class=\"hero-stat-num\">3 组</span>\n        <span class=\"hero-stat-label\">标准化订阅梯度</span>\n      </div>\n      <div class=\"hero-stat-item\">\n        <span class=\"hero-stat-num\">多端兼容</span>\n        <span class=\"hero-stat-label\">通用核心配置文件导入</span>\n      </div>\n      <div class=\"hero-stat-item\">\n        <span class=\"hero-stat-num\">动态调度</span>\n        <span class=\"hero-stat-label\">多设备并发与线路平衡</span>\n      </div>\n      <div class=\"hero-stat-item\">\n        <span class=\"hero-stat-num\">全时工单</span>\n        <span class=\"hero-stat-label\">网络异常排查保障</span>\n      </div>\n    </div>\n  </div>\n\n  \n  <div class=\"hero-band-tertiary\">\n    <div class=\"hero-inner\">\n      专栏观察：现代网络中继不再单纯依赖单个入口的突发表现，而在于吞吐冗余、节点复用率与多终端协议适配的综合平衡。\n    </div>\n  </div>\n</header>\n\n<main>\n  <div class=\"content-wrapper\">\n    \n    <section id=\"overview\">\n      <h2>链路演进与连接拓扑</h2>\n      <div class=\"section-subtext\">探寻网络通道服务在个人与工作流中的实际角色</div>\n      \n      <div class=\"essay-block\">\n        <p>面对分散在异地机房的计算资源与跨区域的内容交付网络，如何维持低延迟且连贯的连接，始终是信息从业者无法回避的命题。91飞机场(91VPN) 在服务逻辑上摒弃了单纯强调理论峰值的做法，转而通过多层级节点池的划分，让流媒体回放、游戏同步与静态资产下载各归其位。</p>\n        <p>在骨干网络中，普通的公网转发容易受到骨干拥塞波动的影响。通过部署专属优化路由与高可用传输切片，能够有效吸收局部网络震荡。无论是在桌面端展开深度资料调研，还是在移动端接收即时推送，稳定且可预期的带宽响应才是核心体验的支柱。</p>\n      </div>\n    </section>\n\n    \n    <section id=\"plans\">\n      <h2>订阅层级与服务规格</h2>\n      <div class=\"section-subtext\">根据吞吐量、并发设备数与专线优先级逐级展开</div>\n\n      <div class=\"plans-stack\">\n        \n        <article class=\"plan-card\">\n          <div class=\"plan-header\">\n            <div>\n              <div class=\"plan-name\">基础版</div>\n              <div>轻度信息检索与轻量化移动访问</div>\n            </div>\n            <div class=\"plan-price-group\">\n              <div class=\"plan-price\">¥15 / 月</div>\n              <div class=\"plan-annual\">按年付仅需 ¥150/年</div>\n            </div>\n          </div>\n          <ul class=\"plan-features\">\n            <li>每月 100GB 极速流量</li>\n            <li>支持 3 台设备同时在线</li>\n            <li>解锁基础流媒体</li>\n            <li>普通线路节点池</li>\n          </ul>\n        </article>\n\n        \n        <article class=\"plan-card featured\">\n          <span class=\"plan-badge\">主流推荐</span>\n          <div class=\"plan-header\">\n            <div>\n              <div class=\"plan-name\">旗舰版</div>\n              <div>针对多媒体影音与交互时延进行专项调优</div>\n            </div>\n            <div class=\"plan-price-group\">\n              <div class=\"plan-price\">¥35 / 月</div>\n              <div class=\"plan-annual\">按年付仅需 ¥350/年</div>\n            </div>\n          </div>\n          <ul class=\"plan-features\">\n            <li>每月 300GB 极速流量</li>\n            <li>支持 5 台设备同时在线</li>\n            <li>全节点原生流媒体解锁</li>\n            <li>IPLC 专线游戏加速优化</li>\n            <li>7x24 优先工单支持</li>\n          </ul>\n        </article>\n\n        \n        <article class=\"plan-card\">\n          <div class=\"plan-header\">\n            <div>\n              <div class=\"plan-name\">团队版</div>\n              <div>高并发协作通道与定制化路由策略</div>\n            </div>\n            <div class=\"plan-price-group\">\n              <div class=\"plan-price\">¥85 / 月</div>\n              <div class=\"plan-annual\">按年付仅需 ¥850/年</div>\n            </div>\n          </div>\n          <ul class=\"plan-features\">\n            <li>每月 1000GB 极速流量</li>\n            <li>支持 20 台设备同时在线</li>\n            <li>VIP 专属高带宽节点</li>\n            <li>支持企业定制路由</li>\n            <li>专属客户经理服务</li>\n          </ul>\n        </article>\n      </div>\n    </section>\n\n    \n    <section id=\"clients\">\n      <h2>通用客户端使用说明</h2>\n      <div class=\"section-subtext\">支持主流协议内核，依托开源或通用网络工具便捷配置</div>\n\n      <div class=\"client-box\">\n        <h3>跨平台配置文件导入流程</h3>\n        <ol class=\"client-steps\">\n          <li><strong>获取配置参数：</strong>在用户控制台生成属于个人账户的订阅 URL 或配置文件。</li>\n          <li><strong>选择适配软件：</strong>根据操作系统（Windows、macOS、Android、iOS 或 Linux），准备支持主流代理协议的开源通用核心客户端。</li>\n          <li><strong>订阅解析与分流设置：</strong>将订阅链接填入客户端配置面板，执行更新操作。建议在路由分流策略中选择“绕过大陆地址”以优化本地流量开销。</li>\n          <li><strong>连通测试：</strong>从节点列表中选择延迟适宜的接入点，启动系统代理并观察连接日志确保建立握手。</li>\n        </ol>\n      </div>\n\n      <div class=\"client-box\">\n        <h3>多端协同注意事项</h3>\n        <ol class=\"client-steps\">\n          <li><strong>设备数量监控：</strong>请留意各自套餐允许的在线终端上限，超出限制可能导致旧连接被主动中断。</li>\n          <li><strong>规则更新频率：</strong>建议每周对订阅信息执行一次刷新，以及时同步新增节点与维护中的故障线路。</li>\n        </ol>\n      </div>\n    </section>\n\n    \n    <section id=\"faq\">\n      <h2>常见问题与解答</h2>\n      <div class=\"section-subtext\">关于节点分流、流量核算与技术支持的深入探讨</div>\n\n      <div class=\"faq-container\">\n        <details class=\"faq-item\">\n          <summary>91飞机场(91VPN) 的各订阅层级如何计算月度流量重置周期？</summary>\n          <p>流量重置周期通常依照用户的订购账单日为基准。例如于当月 15 日订购，则在次月 15 日自动重置可用额度，而非自然月 1 日统一清零。具体可在账户仪表盘中查看倒计时状态。</p>\n        </details>\n\n        <details class=\"faq-item\">\n          <summary>如何理解旗舰版中提供的 IPLC 专线游戏加速优化？</summary>\n          <p>IPLC（国际私有租用线路）在端到端之间建立内网数据交换，避开了复杂的公网骨干路由跳点与出口流量拥堵，因此在抖动控制和丢包率上有显著改善，非常适合对响应时间极度敏感的在线游戏与实时语音通讯。</p>\n        </details>\n\n        <details class=\"faq-item\">\n          <summary>多台设备同时在线时是否会发生冲突？</summary>\n          <p>系统通过活跃会话与认证令牌来追踪并发连接数。各方案均明确界定了允许并发连接的上限（3至20台）。当超过额定数量时，后端接入层会自动限制新连接接入或要求重新认证，请根据团队或个人需求合理规划使用设备。</p>\n        </details>\n\n        <details class=\"faq-item\">\n          <summary>若遇到无法正常拉取节点订阅列表的情况应如何排查？</summary>\n          <p>首先请检查本地系统时间是否与标准时间同步，时区或分钟误差过大会导致 SSL/TLS 证书校验失败；其次可尝试更换本地 DNS 服务器（如配置为常见的公共公共DNS）或临时借用热点环境更新，亦可通过工单系统提交报错日志获取协助。</p>\n        </details>\n      </div>\n    </section>\n  </div>\n</main>\n\n\n<nav class=\"fixed-bottom-nav\">\n  <div class=\"nav-inner\">\n    <div class=\"nav-brand\">91飞机场(91VPN) 专栏纪实</div>\n    <div class=\"nav-links\">\n      <a href=\"#overview\">拓扑架构</a>\n      <a href=\"#plans\">服务套餐</a>\n      <a href=\"#clients\">接入指南</a>\n      <a href=\"#faq\">常见问题</a>\n    </div>\n  </div>\n</nav>",
+          "hash": "86f1d5a1e209a33d3a06405a61025a5ab8cf3b7cd03effb5d7f922f99501e032",
+          "seo": {
+            "title": "91飞机场(91VPN) — 网络拓扑观察与服务架构纪要",
+            "keywords": "91飞机场, 91VPN, 网络代理, 套餐规格, 客户端配置, 流量接入",
+            "description": "91飞机场(91VPN) 专栏观察报告：梳理网络节点规划、周期接入方案与多平台通用客户端配置指引，提供务实冷静的数字化网络连接视角。"
+          },
+          "provider": "grok",
+          "model": "gemini-3.7-flash",
+          "design": {
+            "no": "2343",
+            "hero": "8 全宽色带分层堆叠",
+            "palette": "4 浅灰配电光紫",
+            "nav": "4 底部固定式文字导航",
+            "card": "4 左侧色条标记",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "4 专栏作者式叙述",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "frcmblk.cn",
+    "host": "p-89808f7da5.frcmblk.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "6011f1c32eaa4f473817566c1325228817ac1f0b61d4c7f2a52b810def5ceb33",
+    "sitemap.xml": "ad0bb7653a73c2457af366a4bd71160bf923bf981008c4135c5532f485d80610",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d343d3705c08df640fa48323938f64474b0e130cf99c25eb14c12981d5d1e40d",
+    "robots.txt": "aef77d30e984fd25f8d3484efbeaa285a515d5e358a575a3b35561b50ef36b9d",
+    "2cf09ae60b49484486181f759624f148.txt": "e2719b10b7fc34eae7a3fb1baa9a746b8ed2ef45b83f994ab03fc95193ef1c5a"
+  },
+  "revision": "22e1fcc487a9927f9b4f2c5eb610545ff6aaffb87a642ea9f67591b6f0b72d52"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-89808f7da5.frcmblk.cn/sitemap.xml
